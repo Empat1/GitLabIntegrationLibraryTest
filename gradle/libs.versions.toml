@@ -8,7 +8,7 @@ espressoCore = "3.7.0"
 lifecycleRuntimeKtx = "2.9.4"
 activityCompose = "1.10.0"
 composeBom = "2024.04.01"
-integrationLibrary = "v0.6.28-STDEV-23135-SNAPSHOT"
+integrationLibrary = "v0.6.28-STDEV-22040-SNAPSHOT"
 androidNexusPublish = "2.5.0"
 
 [libraries]

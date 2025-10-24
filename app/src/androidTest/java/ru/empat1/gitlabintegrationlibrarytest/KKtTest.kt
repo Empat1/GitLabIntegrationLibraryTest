@@ -15,15 +15,15 @@ import org.junit.Assert.*
  * See [testing documentation](http://d.android.com/tools/testing).
  */
 @RunWith(AndroidJUnit4::class)
-class ExampleInstrumentedTest {
+class KKtTest {
     @Test
-    fun useAppContext() {
+    fun getLocationTest() {
         // Context of the app under test.
         val appContext = InstrumentationRegistry.getInstrumentation().targetContext
-        val paymentLocation = KktApi.getPaymentLocation(appContext)
-        assertNotNull(paymentLocation?.paymentPlace)
-        assertNotNull(paymentLocation?.paymentAddress)
-        println("${paymentLocation?.paymentPlace} ${paymentLocation?.paymentAddress}")
+        val location = KktApi.getPaymentLocation(appContext)
+        assertNotNull(location?.paymentPlace)
+        assertNotNull(location?.paymentAddress)
+        println("${location?.paymentPlace} ${location?.paymentAddress}")
     }
 
 }
